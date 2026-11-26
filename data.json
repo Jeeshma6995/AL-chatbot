@@ -1,0 +1,22 @@
+[
+    {
+        "User": "hi?",
+        "chatbot": "Hello! How can I help you today?"
+    },
+    {
+        "User": "miss or mr?",
+        "chatbot": "Neither! As an AI chatbot, I don't have a gender. You can just call me by my name or refer to me as an AI. \n\nHow can I help you today?"
+    },
+    {
+        "User": "name?",
+        "chatbot": "I am a large language model trained by Google. You can call me AI. How can I help you today?"
+    },
+    {
+        "User": "anyother?",
+        "chatbot": "It looks like context is missing! \"Any other\" what? \n\nAre you looking for:\n* Another recommendation (movie, book, restaurant, etc.)?\n* Another option or alternative?\n* Another question answered?\n* More information on the previous topic?\n\nLet me know what you're looking for, and I'll be happy to help!"
+    },
+    {
+        "User": "excuse me?",
+        "chatbot": "Hello! How can I help you today?"
+    }
+]
