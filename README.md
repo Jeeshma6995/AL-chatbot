@@ -72,6 +72,7 @@ Enter your API key in the terminal when prompted by the application. Do not shar
 Start the FastAPI server using Uvicorn:
 
 ```bash
+cd "ai chatbot"
 uvicorn main:app --reload
 ```
 
