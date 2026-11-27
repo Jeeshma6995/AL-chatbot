@@ -34,13 +34,13 @@ AI-Chatbot/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/Jeeshma6995/AL-chatbot.git
 ```
 
 Navigate into the project folder:
 
 ```bash
-cd YOUR-REPOSITORY
+cd AL-chatbot
 ```
 
 ### 2. Create a virtual environment
